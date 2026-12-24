@@ -1,19 +1,12 @@
 ---
 lang: en
 ref: raytracer
-man: raytracer
-section: "1"
 title: Raytracer
 description: Ray tracing renderer in C++17, with scenes described in configuration files and shapes and lights loaded as plugins.
 permalink: /en/projects/raytracer/
 ---
 <section>
-  <h2>NAME</h2>
-  <div class="body"><p><b>raytracer</b> — ray tracing renderer</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Usage</h2>
   <div class="body">
     <p class="synopsis"><b>./raytracer</b> <span class="u">scene.cfg</span> <span class="opt">[<b>-a</b> <span class="u">samples</span>]</span></p>
     <p class="synopsis"><b>./raytracer --hardcoded</b></p>
@@ -21,7 +14,7 @@ permalink: /en/projects/raytracer/
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>The project</h2>
   <div class="body">
     <p>Reads a scene from a configuration file, casts one or more rays per pixel and writes the
       image as a PPM file. A quick preview comes first, then the full render; when the scene
@@ -35,7 +28,7 @@ permalink: /en/projects/raytracer/
 </section>
 
 <section>
-  <h2>DESIGN</h2>
+  <h2>Technical choices</h2>
   <div class="body">
     <ul class="list">
       <li><b>Interfaces and plugins.</b> Shapes and lights implement <code>IShape</code> and
@@ -52,9 +45,9 @@ permalink: /en/projects/raytracer/
 </section>
 
 <section>
-  <h2>SEE ALSO</h2>
+  <h2>See also</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/object-oriented-programming/tree/main/raytracer">GitHub repository</a>,
-      <a href="{{ '/en/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/en/' | relative_url }}">Home</a></p>
   </div>
 </section>

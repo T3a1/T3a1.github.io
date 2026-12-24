@@ -1,30 +1,23 @@
 ---
 lang: en
 ref: octopus
-man: octopus
-section: "8"
 title: Octopus
 description: Automated deployment of a five-service application on virtual machines with Ansible, idempotent playbooks and encrypted secrets.
 permalink: /en/projects/octopus/
 ---
 <section>
-  <h2>NAME</h2>
-  <div class="body"><p><b>octopus</b> — deploy a five-service application on virtual machines</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Usage</h2>
   <div class="body">
     <p class="synopsis"><b>ansible-playbook -i</b> <span class="u">production</span> <b>playbook.yml --ask-vault-pass</b></p>
   </div>
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>The project</h2>
   <div class="body">
     <p>One command installs and starts the whole voting application on five virtual machines;
       running it again changes nothing. A second-year project. The same application is
-      deployed on Kubernetes in <a href="{{ '/en/projects/bernstein/' | relative_url }}">bernstein(8)</a>.</p>
+      deployed on Kubernetes in <a href="{{ '/en/projects/bernstein/' | relative_url }}">Bernstein</a>.</p>
 <pre class="diagram" aria-label="Diagram: poll to redis, worker to postgresql, result reads postgresql; each service on its own machine.">
 voters ──► poll ──► redis ──► worker ──► postgresql ◄── result ◄── viewers
           (VM 1)   (VM 2)    (VM 3)       (VM 4)        (VM 5)</pre>
@@ -32,7 +25,7 @@ voters ──► poll ──► redis ──► worker ──► postgresql ◄�
 </section>
 
 <section>
-  <h2>DESIGN</h2>
+  <h2>Technical choices</h2>
   <div class="body">
     <ul class="list">
       <li><b>One role per service.</b> <code>base</code>, <code>redis</code>, <code>postgresql</code>,
@@ -49,10 +42,10 @@ voters ──► poll ──► redis ──► worker ──► postgresql ◄�
 </section>
 
 <section>
-  <h2>SEE ALSO</h2>
+  <h2>See also</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/devops/tree/main/octopus">GitHub repository</a>,
-      <a href="{{ '/en/projects/bernstein/' | relative_url }}">bernstein(8)</a>,
-      <a href="{{ '/en/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/en/projects/bernstein/' | relative_url }}">Bernstein</a>,
+      <a href="{{ '/en/' | relative_url }}">Home</a></p>
   </div>
 </section>

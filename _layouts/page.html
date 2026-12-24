@@ -1,0 +1,45 @@
+<!doctype html>
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign other = site.pages | where: "ref", page.ref | where_exp: "p", "p.lang != page.lang" | first -%}
+{%- assign project = site.data.projects | where: "slug", page.ref | first -%}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  {% seo title=false %}
+  <title>{% if page.ref == "home" %}Léandre Fouret{% else %}{{ page.title }} · Léandre Fouret{% endif %}</title>
+  {%- if other %}
+  <link rel="alternate" hreflang="{{ other.lang }}" href="{{ other.url | absolute_url }}">
+  {%- endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</head>
+<body class="{% if page.ref == 'home' %}home{% else %}inner{% endif %}">
+  <header class="top">
+    <nav class="wrap">
+      <a class="name" href="{{ t.home | relative_url }}">Léandre Fouret</a>
+      <a href="{{ t.home | relative_url }}#projects">{{ t.nav.projects }}</a>
+      <a href="{{ t.home | relative_url }}#background">{{ t.nav.background }}</a>
+      <a href="{{ t.home | relative_url }}#contact">{{ t.nav.contact }}</a>
+      {%- if other %}
+      <a href="{{ other.url | relative_url }}" hreflang="{{ other.lang }}" lang="{{ other.lang }}">{{ other.lang | upcase }}</a>
+      {%- endif %}
+    </nav>
+    {%- unless page.ref == "home" %}
+    <div class="wrap title">
+      <h1>{{ page.title }}</h1>
+      <p>{{ page.description }}</p>
+      {%- if project %}
+      <p class="meta">{{ project.tech }}<br>{{ project[page.lang].context }}</p>
+      {%- endif %}
+    </div>
+    {%- endunless %}
+  </header>
+  <main>
+{{ content }}
+  </main>
+  {%- unless page.ref == "home" %}
+  <p class="wrap back"><a href="{{ t.home | relative_url }}#projects">{{ t.back }}</a></p>
+  {%- endunless %}
+</body>
+</html>

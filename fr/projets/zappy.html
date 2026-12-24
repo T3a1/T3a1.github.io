@@ -1,19 +1,12 @@
 ---
 lang: fr
 ref: zappy
-man: zappy
-section: "6"
 title: Zappy
 description: Simulation multijoueur avec un serveur en C, des IA autonomes en Python et une vue 3D en C++, reliés par un protocole TCP.
 permalink: /fr/projets/zappy/
 ---
 <section>
-  <h2>NOM</h2>
-  <div class="body"><p><b>zappy</b> — simulation multijoueur où des équipes d'IA s'affrontent</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Utilisation</h2>
   <div class="body">
     <p class="synopsis"><b>zappy_server -p</b> <span class="u">port</span> <b>-x</b> <span class="u">largeur</span> <b>-y</b> <span class="u">hauteur</span> <b>-n</b> <span class="u">équipe</span>… <b>-c</b> <span class="u">joueurs</span> <b>-f</b> <span class="u">fréquence</span></p>
     <p class="synopsis"><b>zappy_ai -p</b> <span class="u">port</span> <b>-n</b> <span class="u">équipe</span> <span class="opt">[<b>-h</b> <span class="u">machine</span>]</span></p>
@@ -22,7 +15,7 @@ permalink: /fr/projets/zappy/
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>Le projet</h2>
   <div class="body">
     <p>Projet de fin de 2e année, à cinq. Sur une carte en forme de tore, des équipes d'IA
       ramassent de la nourriture et des pierres et montent de niveau par des rituels collectifs.
@@ -36,7 +29,7 @@ zappy_ai ──┘                             (C, poll)            (C++, raylib
 </section>
 
 <section>
-  <h2>RÔLE</h2>
+  <h2>Mon rôle</h2>
   <div class="body">
     <p>J'ai coordonné l'équipe (architecture, répartition, intégration des trois parties) et
       écrit le serveur avec un coéquipier.</p>
@@ -44,7 +37,7 @@ zappy_ai ──┘                             (C, poll)            (C++, raylib
 </section>
 
 <section>
-  <h2>CONCEPTION</h2>
+  <h2>Choix techniques</h2>
   <div class="body">
     <ul class="list">
       <li><b>Serveur sans thread.</b> Une seule boucle <code>poll()</code> sert tous les clients ;
@@ -62,11 +55,11 @@ zappy_ai ──┘                             (C, poll)            (C++, raylib
 </section>
 
 <section>
-  <h2>VOIR AUSSI</h2>
+  <h2>Voir aussi</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/zappy">dépôt GitHub</a>,
-      <a href="{{ '/fr/projets/r-type/' | relative_url }}">r-type(6)</a>,
-      <a href="{{ '/fr/projets/myteams/' | relative_url }}">myteams(1)</a>,
-      <a href="{{ '/fr/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/fr/projets/r-type/' | relative_url }}">R-Type</a>,
+      <a href="{{ '/fr/projets/myteams/' | relative_url }}">myTeams</a>,
+      <a href="{{ '/fr/' | relative_url }}">Accueil</a></p>
   </div>
 </section>

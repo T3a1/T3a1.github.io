@@ -1,26 +1,19 @@
 ---
 lang: en
 ref: dashboard
-man: dashboard
-section: "1"
 title: Dashboard
 description: Web dashboard of widgets refreshed in the background, with a .NET API, React, PostgreSQL, OAuth sign-in and 193 integration tests.
 permalink: /en/projects/dashboard/
 ---
 <section>
-  <h2>NAME</h2>
-  <div class="body"><p><b>dashboard</b> — personal dashboard of web widgets</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Usage</h2>
   <div class="body">
     <p class="synopsis"><b>docker compose up</b> <span class="opt">[<b>--build</b>]</span></p>
   </div>
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>The project</h2>
   <div class="body">
     <p>Each user picks services (weather, cryptocurrency, NASA, Duolingo, GitHub) and places
       their widgets on a grid. Every widget has its own settings and refresh rate, from 10
@@ -36,7 +29,7 @@ browser ──► nginx ──┬── React app (static files)
 </section>
 
 <section>
-  <h2>ROLE</h2>
+  <h2>My role</h2>
   <div class="body">
     <p>I wrote the .NET API and its test suite, sign-in with Google and Microsoft (OpenID
       Connect), GitHub account linking over OAuth, the containers and the documentation. My
@@ -45,7 +38,7 @@ browser ──► nginx ──┬── React app (static files)
 </section>
 
 <section>
-  <h2>DESIGN</h2>
+  <h2>Technical choices</h2>
   <div class="body">
     <ul class="list">
       <li><b>Server-side refresh.</b> The server updates every widget in the background and
@@ -66,9 +59,9 @@ browser ──► nginx ──┬── React app (static files)
 </section>
 
 <section>
-  <h2>SEE ALSO</h2>
+  <h2>See also</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/dashboard">GitHub repository</a>,
-      <a href="{{ '/en/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/en/' | relative_url }}">Home</a></p>
   </div>
 </section>

@@ -1,19 +1,12 @@
 ---
 lang: fr
 ref: r-type
-man: r-type
-section: "6"
 title: R-Type
 description: Jeu de tir multijoueur en réseau en C++20, avec un protocole UDP binaire, un serveur autoritaire, la prédiction et l'interpolation côté client.
 permalink: /fr/projets/r-type/
 ---
 <section>
-  <h2>NOM</h2>
-  <div class="body"><p><b>r-type</b> — jeu de tir multijoueur en réseau, jusqu'à 4 joueurs</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Utilisation</h2>
   <div class="body">
     <p class="synopsis"><b>./rtype.py</b> <span class="opt">[<b>--native</b>]</span> <span class="opt">[<b>-c</b> <span class="u">clients</span>]</span></p>
     <p class="synopsis"><b>./rtype.py --server-only</b> <span class="opt">[<b>--native</b>]</span></p>
@@ -22,7 +15,7 @@ permalink: /fr/projets/r-type/
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>Le projet</h2>
   <div class="body">
     <p>Remake en réseau du jeu d'arcade de 1987, réalisé en 3e année par une équipe de quatre.
       Jusqu'à quatre joueurs coopèrent contre des vagues d'ennemis et des boss. Le serveur est
@@ -32,7 +25,7 @@ permalink: /fr/projets/r-type/
 </section>
 
 <section>
-  <h2>RÔLE</h2>
+  <h2>Mon rôle</h2>
   <div class="body">
     <p>J'ai posé les fondations du client, du serveur et du premier ECS, puis conçu le protocole
       et la couche réseau. J'ai écrit l'interpolation et la prédiction côté client, les salles et
@@ -42,7 +35,7 @@ permalink: /fr/projets/r-type/
 </section>
 
 <section>
-  <h2>CONCEPTION</h2>
+  <h2>Choix techniques</h2>
   <div class="body">
     <ul class="list">
       <li><b>Protocole binaire sur UDP.</b> En-tête de 12 octets, entités sur 16 octets,
@@ -63,7 +56,7 @@ permalink: /fr/projets/r-type/
 </section>
 
 <section>
-  <h2>FIGURE</h2>
+  <h2>Mesures</h2>
   <div class="body">
     <figure>
       <img src="{{ '/assets/img/r-type-delay.png' | relative_url }}" width="1080" height="480" loading="lazy"
@@ -75,11 +68,11 @@ permalink: /fr/projets/r-type/
 </section>
 
 <section>
-  <h2>VOIR AUSSI</h2>
+  <h2>Voir aussi</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/RType-mirror">dépôt GitHub</a>,
       <a href="https://t3a1.github.io/RType-mirror/fr/">documentation</a>,
-      <a href="{{ '/fr/projets/zappy/' | relative_url }}">zappy(6)</a>,
-      <a href="{{ '/fr/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/fr/projets/zappy/' | relative_url }}">Zappy</a>,
+      <a href="{{ '/fr/' | relative_url }}">Accueil</a></p>
   </div>
 </section>

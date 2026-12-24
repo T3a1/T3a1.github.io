@@ -1,19 +1,12 @@
 ---
 lang: en
 ref: r-type
-man: r-type
-section: "6"
 title: R-Type
 description: Networked multiplayer shooter in C++20, with a binary UDP protocol, an authoritative server, and client-side prediction and interpolation.
 permalink: /en/projects/r-type/
 ---
 <section>
-  <h2>NAME</h2>
-  <div class="body"><p><b>r-type</b> — networked multiplayer shooter for up to 4 players</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Usage</h2>
   <div class="body">
     <p class="synopsis"><b>./rtype.py</b> <span class="opt">[<b>--native</b>]</span> <span class="opt">[<b>-c</b> <span class="u">clients</span>]</span></p>
     <p class="synopsis"><b>./rtype.py --server-only</b> <span class="opt">[<b>--native</b>]</span></p>
@@ -22,7 +15,7 @@ permalink: /en/projects/r-type/
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>The project</h2>
   <div class="body">
     <p>A networked remake of the 1987 arcade game, built in third year by a team of four. Up
       to four players team up against waves of enemies and bosses. The server is the only judge
@@ -32,7 +25,7 @@ permalink: /en/projects/r-type/
 </section>
 
 <section>
-  <h2>ROLE</h2>
+  <h2>My role</h2>
   <div class="body">
     <p>I laid the foundations of the client, the server and the first ECS, then designed the
       protocol and the network layer. I wrote the client-side interpolation and prediction, the
@@ -42,7 +35,7 @@ permalink: /en/projects/r-type/
 </section>
 
 <section>
-  <h2>DESIGN</h2>
+  <h2>Technical choices</h2>
   <div class="body">
     <ul class="list">
       <li><b>Binary protocol over UDP.</b> 12-byte header, 16-byte entity records, datagrams of
@@ -62,7 +55,7 @@ permalink: /en/projects/r-type/
 </section>
 
 <section>
-  <h2>FIGURE</h2>
+  <h2>Measurements</h2>
   <div class="body">
     <figure>
       <img src="{{ '/assets/img/r-type-delay.png' | relative_url }}" width="1080" height="480" loading="lazy"
@@ -74,11 +67,11 @@ permalink: /en/projects/r-type/
 </section>
 
 <section>
-  <h2>SEE ALSO</h2>
+  <h2>See also</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/RType-mirror">GitHub repository</a>,
       <a href="https://t3a1.github.io/RType-mirror/">documentation</a>,
-      <a href="{{ '/en/projects/zappy/' | relative_url }}">zappy(6)</a>,
-      <a href="{{ '/en/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/en/projects/zappy/' | relative_url }}">Zappy</a>,
+      <a href="{{ '/en/' | relative_url }}">Home</a></p>
   </div>
 </section>

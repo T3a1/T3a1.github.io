@@ -1,36 +1,28 @@
 # Order = order on the home page.
-- slug: r-type
-  section: "6"
-  tech: C++20 · Asio · raylib · Conan · Docker
+- slug: area
+  name: AREA
+  tech: Claude Code · GitHub · TypeScript · NestJS · PostgreSQL
   fr:
-    context: 3e année, équipe de 4
-    summary: Jeu de tir en réseau jusqu'à 4 joueurs. Bases du client et du serveur, protocole UDP binaire, prédiction et interpolation, salles et lobby.
+    context: 3e année, équipe de 4, en cours
+    summary: Quatre personnes, chacune avec son agent IA. Conception du cadre commun, avec ses rôles, ses règles et ses permissions. 116 contributions fusionnées en un mois, dont 110 relues par un coéquipier.
   en:
-    context: 3rd year, team of 4
-    summary: Networked shooter for up to 4 players. Client and server foundations, binary UDP protocol, prediction and interpolation, rooms and lobby.
+    context: 3rd year, team of 4, in progress
+    summary: Four people, each working with an AI agent. Design of the shared framework, with its roles, rules and permissions. 116 contributions merged in a month, 110 of them reviewed by a teammate.
 
-- slug: bernstein
-  section: "8"
-  tech: Kubernetes · Kustomize · Docker · Azure
+# No page of its own: page false shows the row without a link.
+- slug: stage-copilot
+  name: stage-copilot
+  page: false
+  tech: Python · MCP
   fr:
-    context: 3e année, binôme
-    summary: Une application à 5 composants déployée sur Kubernetes (Azure AKS) avec des mises à jour sans coupure, de l'autoscaling et des NetworkPolicies.
+    context: projet personnel
+    summary: Serveur MCP qui permet à un agent IA de préparer mes candidatures, de la recherche d'offres aux relances, grâce à 14 outils.
   en:
-    context: 3rd year, pair project
-    summary: A five-component application deployed on Kubernetes (Azure AKS) with zero-downtime updates, autoscaling and NetworkPolicies.
-
-- slug: dashboard
-  section: "1"
-  tech: .NET 10 · React · PostgreSQL · Docker Compose
-  fr:
-    context: 3e année, binôme
-    summary: Tableau de bord web de widgets rafraîchis en arrière-plan. API, connexion OAuth et 193 tests d'intégration.
-  en:
-    context: 3rd year, pair project
-    summary: Web dashboard of widgets refreshed in the background. API, OAuth sign-in and 193 integration tests.
+    context: personal project
+    summary: MCP server that lets an AI agent prepare my applications, from finding offers to following up, through 14 tools.
 
 - slug: zappy
-  section: "6"
+  name: Zappy
   tech: C · Python · C++ · raylib
   fr:
     context: 2e année, équipe de 5
@@ -40,27 +32,58 @@
     summary: Multiplayer simulation with a C server, autonomous Python AIs and a 3D viewer. Led the team, co-wrote the server.
 
 - slug: octopus
-  section: "8"
+  name: Octopus
   tech: Ansible · Ansible Vault · systemd
   fr:
     context: 2e année
-    summary: La même application que bernstein, déployée sur des machines virtuelles avec des playbooks idempotents et des secrets chiffrés.
+    summary: La même application que Bernstein, déployée sur des machines virtuelles avec des playbooks idempotents et des secrets chiffrés.
   en:
     context: 2nd year
-    summary: The same application as bernstein, deployed on virtual machines with idempotent playbooks and encrypted secrets.
+    summary: The same application as Bernstein, deployed on virtual machines with idempotent playbooks and encrypted secrets.
+
+- slug: r-type
+  name: R-Type
+  tech: C++20 · Asio · raylib · Conan · Docker
+  fr:
+    context: 3e année, équipe de 4
+    summary: Jeu de tir en réseau jusqu'à 4 joueurs. Bases du client et du serveur, protocole UDP binaire, prédiction et interpolation, salles et lobby.
+  en:
+    context: 3rd year, team of 4
+    summary: Networked shooter for up to 4 players. Client and server foundations, binary UDP protocol, prediction and interpolation, rooms and lobby.
+
+- slug: bernstein
+  name: Bernstein
+  tech: Kubernetes · Kustomize · Docker · Azure
+  fr:
+    context: 3e année, binôme
+    summary: Une application à 5 composants déployée sur Kubernetes (Azure AKS) avec des mises à jour sans coupure, de l'autoscaling et des NetworkPolicies.
+  en:
+    context: 3rd year, pair project
+    summary: A five-component application deployed on Kubernetes (Azure AKS) with zero-downtime updates, autoscaling and NetworkPolicies.
+
+- slug: dashboard
+  name: Dashboard
+  tech: .NET 10 · React · PostgreSQL · Docker Compose
+  fr:
+    context: 3e année, binôme
+    summary: Tableau de bord web de widgets rafraîchis en arrière-plan. API, connexion OAuth et 193 tests d'intégration.
+  en:
+    context: 3rd year, pair project
+    summary: Web dashboard of widgets refreshed in the background. API, OAuth sign-in and 193 integration tests.
 
 - slug: drive
-  section: "8"
+  name: Drive familial
   tech: Raspberry Pi · OpenMediaVault · WireGuard
   fr:
     context: projet personnel
     summary: Stockage auto-hébergé pour la famille, avec comptes et droits d'accès, accès distant par VPN et sauvegardes automatiques.
   en:
+    name: Family drive
     context: personal project
     summary: Self-hosted storage for the family, with accounts and access rights, remote access over VPN and automatic backups.
 
 - slug: myteams
-  section: "1"
+  name: myTeams
   tech: C++ · sockets · poll
   fr:
     context: 2e année
@@ -70,7 +93,7 @@
     summary: Client-server team chat, with its own TCP protocol and on-disk persistence.
 
 - slug: raytracer
-  section: "1"
+  name: Raytracer
   tech: C++17 · libconfig · dlopen
   fr:
     context: 2e année

@@ -1,26 +1,19 @@
 ---
 lang: en
 ref: drive
-man: drive
-section: "8"
 title: Family drive
 description: Self-hosted family storage on a Raspberry Pi with OpenMediaVault, remote access over a WireGuard VPN and automatic backups.
 permalink: /en/projects/drive/
 ---
 <section>
-  <h2>NAME</h2>
-  <div class="body"><p><b>drive</b> — self-hosted family storage</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Usage</h2>
   <div class="body">
     <p class="synopsis"><b>wg-quick up</b> <span class="u">drive</span></p>
   </div>
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>The project</h2>
   <div class="body">
     <p>A personal project. My family wanted to stop depending on an external cloud and to have
       as much space as needed. I set up a NAS on a Raspberry Pi that everyone uses, at home or
@@ -37,7 +30,7 @@ away:      device ══ WireGuard tunnel ══► Raspberry Pi
 </section>
 
 <section>
-  <h2>DESIGN</h2>
+  <h2>Technical choices</h2>
   <div class="body">
     <ul class="list">
       <li><b>Remote access without exposure.</b> The server is not open to the Internet: from
@@ -51,9 +44,9 @@ away:      device ══ WireGuard tunnel ══► Raspberry Pi
 </section>
 
 <section>
-  <h2>SEE ALSO</h2>
+  <h2>See also</h2>
   <div class="body">
-    <p><a href="{{ '/en/projects/octopus/' | relative_url }}">octopus(8)</a>,
-      <a href="{{ '/en/' | relative_url }}">leandre(1)</a></p>
+    <p><a href="{{ '/en/projects/octopus/' | relative_url }}">Octopus</a>,
+      <a href="{{ '/en/' | relative_url }}">Home</a></p>
   </div>
 </section>

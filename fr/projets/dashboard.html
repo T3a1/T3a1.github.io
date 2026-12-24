@@ -1,26 +1,19 @@
 ---
 lang: fr
 ref: dashboard
-man: dashboard
-section: "1"
 title: Dashboard
 description: Tableau de bord web de widgets rafraîchis en arrière-plan, avec une API .NET, React, PostgreSQL, une connexion OAuth et 193 tests d'intégration.
 permalink: /fr/projets/dashboard/
 ---
 <section>
-  <h2>NOM</h2>
-  <div class="body"><p><b>dashboard</b> — tableau de bord personnel de widgets web</p></div>
-</section>
-
-<section>
-  <h2>SYNOPSIS</h2>
+  <h2>Utilisation</h2>
   <div class="body">
     <p class="synopsis"><b>docker compose up</b> <span class="opt">[<b>--build</b>]</span></p>
   </div>
 </section>
 
 <section>
-  <h2>DESCRIPTION</h2>
+  <h2>Le projet</h2>
   <div class="body">
     <p>Chaque utilisateur choisit des services (météo, cryptomonnaie, NASA, Duolingo, GitHub)
       et place leurs widgets sur une grille. Chaque widget a ses réglages et sa fréquence de
@@ -36,7 +29,7 @@ navigateur ──► nginx ──┬── application React (fichiers statiques
 </section>
 
 <section>
-  <h2>RÔLE</h2>
+  <h2>Mon rôle</h2>
   <div class="body">
     <p>J'ai écrit l'API .NET et sa suite de tests, la connexion avec Google et Microsoft
       (OpenID Connect), la liaison de compte GitHub par OAuth, la mise en conteneurs et la
@@ -45,7 +38,7 @@ navigateur ──► nginx ──┬── application React (fichiers statiques
 </section>
 
 <section>
-  <h2>CONCEPTION</h2>
+  <h2>Choix techniques</h2>
   <div class="body">
     <ul class="list">
       <li><b>Rafraîchissement côté serveur.</b> Le serveur met à jour chaque widget en
@@ -66,9 +59,9 @@ navigateur ──► nginx ──┬── application React (fichiers statiques
 </section>
 
 <section>
-  <h2>VOIR AUSSI</h2>
+  <h2>Voir aussi</h2>
   <div class="body">
     <p><a href="https://github.com/T3a1/dashboard">dépôt GitHub</a>,
-      <a href="{{ '/fr/' | relative_url }}">leandre(1)</a></p>
+      <a href="{{ '/fr/' | relative_url }}">Accueil</a></p>
   </div>
 </section>
